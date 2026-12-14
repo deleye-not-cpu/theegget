@@ -36,5 +36,11 @@
   <footer>
     &copy; 2026 Theegget. All rights reserved
   </footer>
+  <script>
+document.querySelector(".pfp").oncontextmenu = e => {
+    e.preventDefault();
+    e.target.title = "Hey bud, you're not stealing my logo.";
+};
+</script>
 </body>
 </html>
